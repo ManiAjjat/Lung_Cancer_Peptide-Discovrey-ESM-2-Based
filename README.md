@@ -1,119 +1,57 @@
-# IST Project: Anticancer Peptide Prediction for Lung Cancer
+# Lung cancer anticancer peptide prediction
 
-An end-to-end machine-learning research workflow for classifying lung-cancer anticancer peptides (ACPs) using physicochemical descriptors, frozen ESM-2 protein-language-model embeddings, traditional classifiers, sequence-similarity audits, calibration analysis, and residue-level interpretation.
+This repository compares sequence representations for peptide activity prediction. The original study focuses on 901 lung-cancer anticancer peptide records. The revised benchmark extends the comparison to ten peptide-activity tasks using grouped nested cross-validation.
 
-> **Project status:** research prototype with 86 documented analysis steps and publication-oriented outputs. This repository is not a clinical diagnostic system.
+## Revised benchmark
 
-## Research overview
+| Component | Design |
+| --- | --- |
+| Data | Ten tasks from nine named collections |
+| Representations | 32 physicochemical descriptors, frozen ESM-2, frozen ProtBERT, frozen ProGen2-small |
+| Classifiers | Logistic regression, RBF-SVM, random forest, XGBoost |
+| Evaluation | Five grouped outer folds and four grouped inner folds per outer fold |
+| Grouping | Connected sequence families at 0.80 normalized edit similarity |
+| Selection | 24 candidates per classifier, ranked by mean inner-fold average precision |
 
-The workflow evaluates whether learned ESM-2 representations improve ACP classification over conventional peptide descriptors. It includes:
+The release contains 800 accepted outer evaluations and 160 complete five-fold prediction sets. QC verified 469,328 predictions and reproduced the fold-level and pooled metrics from those predictions. Preprocessing and model selection were fitted within the designated training partitions. [Evaluation protocol](revision_protocol/evaluation_protocol_v4.md) · [Final release QC](revision_runs/step21_lr_production_repair/final_repair_qc.md)
 
-- quality control and binary-label preparation for 901 peptide sequences;
-- physicochemical feature extraction and correlation analysis;
-- fixed train/test splitting and cross-validation folds;
-- logistic regression, SVM, random forest, and XGBoost baselines;
-- frozen `facebook/esm2_t33_650M_UR50D` embeddings and matched classifiers;
-- paired bootstrap comparisons, calibration, and decision-curve analysis;
-- sequence-redundancy, novelty, nearest-neighbor, and family audits;
-- representation-complementarity and feature-fusion experiments;
-- hard-case, residue-perturbation, and motif-context interpretation;
-- manuscript tables and publication-ready main/supplementary figures.
+## Results and data documentation
 
-## Repository layout
+| Resource | Start here |
+| --- | --- |
+| Benchmark composition and provenance | [Locked-task register](revision_data/benchmark_batch02/locked_task_register.csv) · [Dataset audit](revision_data/benchmark_batch02/batch02_audit.md) · [Exact sequence overlap](revision_data/benchmark_batch02/cross_task_exact_overlap.csv) |
+| Average precision by task, classifier, and representation | [All-task AP summary](revision_runs/step21_lr_production_repair/aggregate_v2/ap_descriptive_by_task.csv) |
+| Detailed metrics | [Outer-fold metrics](revision_runs/step21_lr_production_repair/aggregate_v2/fold_metrics.csv) · [Pooled OOF metrics](revision_runs/step21_lr_production_repair/aggregate_v2/pooled_oof_metrics.csv) |
+| Paired comparisons and uncertainty | [Results review](revision_results/step22_paired_uncertainty/results_review.md) · [Mean-fold intervals](revision_results/step22_paired_uncertainty/mean_outer_fold_paired_comparisons.csv) · [Pooled intervals](revision_results/step22_paired_uncertainty/pooled_oof_paired_comparisons.csv) |
+| Artifact provenance | [Feature manifest](revision_embeddings/feature_release_v2/feature_manifest_v2.json) · [Aggregate-v2 manifest](revision_runs/step21_lr_production_repair/aggregate_v2/results_release_manifest.json) · [Uncertainty specification](revision_results/step22_paired_uncertainty/uncertainty_spec_v1.json) |
 
-```text
-ist-project/
-|-- data/                  # Source peptide dataset
-|-- derived/               # Processed labels, splits, features, and embeddings
-|-- figures/               # Analysis figures produced throughout the workflow
-|-- results/               # Statistical summaries, metrics, predictions, and QC
-|-- scripts/               # Numbered reproducible analysis scripts
-|-- src/ist_project/       # Python package scaffold
-|-- tests/                 # Smoke tests
-|-- requirements.txt       # Python dependencies
-`-- software_versions.txt  # Versions used for the completed analysis
-```
+Mean outer-fold AP weights each fold equally. Within folds, SVM ranking uses raw margins and the other classifiers use class-1 probabilities. Pooled OOF ranking uses class-1 probabilities for every classifier. The uncertainty analysis uses 5,000 paired bootstrap draws of complete sequence families within each outer fold. Its intervals describe uncertainty conditional on the fitted models and fixed predictions. They omit variability from retraining and changing partitions.
 
+The original lung dataset has 99 active and 802 negative-labelled records. The negative class includes experimentally inactive and virtual records. Label definitions and evidence vary across tasks, and some tasks share sequences and source collections. Interpret performance within each task and consult the dataset audit when comparing across tasks. [Lung dataset](data/ACPs_Lung_cancer.csv) · [Source dependencies](revision_runs/step21_lr_production_repair/aggregate_v2/task_source_dependencies.csv)
 
-## Revised grouped benchmark
+## Repository guide
 
-The revision evaluates ten peptide tasks using grouped nested cross-validation, four classifiers and four representations. [Aggregate-v2 QC](revision_runs/step21_lr_production_repair/final_repair_qc.md) records 800 accepted outer evaluations and 160 complete five-fold prediction sets.
+- `revision_data/` contains dataset audits, source documentation, the task register, and frozen assignments.
+- `revision_protocol/` contains the evaluation protocol, metric routing, SVM workflow, and focused tests.
+- `revision_embeddings/` contains feature-extraction code, checkpoint specifications, and QC.
+- `revision_runs/` contains classifier evaluation and numerical repair code, plus the verified aggregate-v2 tables.
+- `revision_results/step22_paired_uncertainty/` contains the bootstrap code, specification, and comparison tables.
+- `data/`, `derived/`, `scripts/`, and `results/` hold the original lung workflow and its artifacts.
 
-- [Evaluation protocol](revision_protocol/evaluation_protocol_v4.md) and [locked tasks](revision_data/benchmark_batch02/locked_task_register.csv)
-- [All-task AP results](revision_runs/step21_lr_production_repair/aggregate_v2/ap_descriptive_by_task.csv), [fold metrics](revision_runs/step21_lr_production_repair/aggregate_v2/fold_metrics.csv) and [pooled metrics](revision_runs/step21_lr_production_repair/aggregate_v2/pooled_oof_metrics.csv)
-- [Paired uncertainty review](revision_results/step22_paired_uncertainty/results_review.md) and [comparison specification](revision_results/step22_paired_uncertainty/uncertainty_spec_v1.json)
+## Reproducibility
 
-The revision folders contain analysis source code, frozen specifications, derived results and supporting documentation. Some paths in the original manifests refer to local artifacts outside this upload, including source data snapshots, model weights, feature matrices, fitted models, and per-peptide predictions. Executing the full pipeline requires those inputs and matching hashes. The results review describes uncertainty conditional on the fitted models and fixed out-of-fold predictions.
+The published tables can be inspected directly. A full rerun requires the exact source snapshots, feature matrices, fitted artifacts, and per-peptide predictions referenced by the frozen manifests, as applicable to the stage. Some of those artifacts are kept outside Git. Use the paths and hashes in the relevant manifest to verify local inputs. The production manifest records the revised runtime, and the legacy environment is documented separately. [Grouped production manifest](revision_runs/step18_grouped_nested_cv/production_run_manifest.json) · [Original environment](software_versions.txt)
 
-## Dataset
-
-`data/ACPs_Lung_cancer.csv` contains 901 peptide records with the fields `ID`, `sequence`, and `class`. The project maps `very active` and `mod. active` records to the Active class, and `inactive - exp` and `inactive - virtual` records to the Inactive class.
-
-| Binary class | Peptides |
-|---|---:|
-| Active | 99 |
-| Inactive | 802 |
-| Total | 901 |
-
-The dataset is strongly imbalanced; the workflow therefore reports metrics beyond accuracy, including MCC, F1, ROC-AUC, PR-AUC, uncertainty intervals, and calibration measures.
-
-## Environment setup
-
-Python 3.11 was used for the completed workflow.
+With the project dependencies installed, run the focused protocol tests from the repository root.
 
 ```bash
-python -m venv .venv
+python -m unittest discover -s revision_protocol -p "test_*.py"
 ```
 
-On Windows PowerShell:
+The grouped release leaves ordinary stratified nested CV, the measured-only sensitivity analysis, and the downstream effect of the documented ESM-2 batch variation open.
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
+## Intended use
 
-The ESM-2 model weights are downloaded from Hugging Face when required. The local model cache is intentionally excluded from Git because it is approximately 2.5 GB and can be regenerated.
-
-## Running the workflow
-
-The analysis is organized as sequential scripts in `scripts/`. Run scripts from the repository root in numerical order. For example:
-
-```powershell
-python scripts/01_prepare_data.py
-python scripts/02_verify_binary_data.py
-python scripts/03_traditional_features.py
-```
-
-Later scripts depend on outputs generated by earlier scripts. The completed environment and detailed provenance are recorded in `software_versions.txt` and the result/QC tables.
-
-Some scripts retain the original Windows project path (`E:\postdoc-work\ist-project`) to reproduce the completed run. Change their `PROJECT_DIR` constant if the repository is cloned elsewhere.
-
-## Testing
-
-```bash
-python -m unittest discover -s tests
-```
-
-## Key outputs
-
-- Primary manuscript tables: `manuscript/tables/`
-- Publication-ready main figures: `manuscript/main_figures_high_impact/`
-- Supplementary Tables S1-S18 and Figures S1-S3: `manuscript/supplementary_files/`
-- Machine-readable analysis results: `results/`
-- Full analysis figures: `figures/`
-
-## Reproducibility notes
-
-- Fixed splits and cross-validation assignments are stored in `derived/`.
-- QC tables accompany all major analysis stages in `results/`.
-- Supplementary copies have a SHA-256 source manifest.
-- Downloaded model weights, virtual environments, bytecode, and local run logs are excluded.
-
-## Responsible use
-
-This repository contains computational research outputs. Predictions require independent experimental validation and must not be used as medical advice or as a substitute for laboratory and clinical evaluation.
-
-## Maintainer
+This repository supports computational research. Predictions require independent experimental validation before any clinical application.
 
 Maintained by [ManiAjjat](https://github.com/ManiAjjat).
