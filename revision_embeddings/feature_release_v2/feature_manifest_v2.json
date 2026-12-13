@@ -1,0 +1,697 @@
+{
+  "schema_version": 2,
+  "frozen_on": "2026-12-09",
+  "status": "ready_for_classifier_evaluation",
+  "prior_feature_manifest": {
+    "path": "revision_embeddings/full_extraction/feature_manifest_v1.json",
+    "sha256": "618232228cb8cb55e6272350042f3401d822e04b0841dd6c3372dd815c633cad",
+    "bytes": 12134
+  },
+  "locked_task_register": {
+    "path": "revision_data/benchmark_batch02/locked_task_register.csv",
+    "sha256": "0e9a60c71018d263f393805a6976ade22f9ca51aae75f6b2534195d2edd7a3fa",
+    "bytes": 2444
+  },
+  "evaluation_protocol": {
+    "path": "revision_protocol/evaluation_protocol_v4.md",
+    "sha256": "0c0d98281d1866af4bb9267bd5dfd90b2d9e0896ec6bc7bbadd35f061f351771",
+    "bytes": 15053
+  },
+  "unique_sequences": 27220,
+  "task_rows": 29333,
+  "sequence_cache_index": {
+    "path": "revision_embeddings/full_extraction/sequence_cache_index.csv",
+    "sha256": "fa95c5084a411074c266c037be2f83dcb31c325e273154f8f97f342da2680157",
+    "bytes": 3643960
+  },
+  "task_id_mapping": {
+    "path": "revision_embeddings/full_extraction/task_id_mapping.csv",
+    "sha256": "776da6d3924f7d153d18f19ca924f855930bf8ee389437e0e0b76828e3b5ba35",
+    "bytes": 5992669
+  },
+  "tasks": [
+    {
+      "task": "lung",
+      "rows": 901,
+      "dataset": {
+        "path": "data/ACPs_Lung_cancer.csv",
+        "sha256": "52a04ce8fe96bba03c52f5e092369b2f9ca8a237f214a197cdfb4fae564c1a00",
+        "bytes": 36597
+      },
+      "grouped_assignments": {
+        "path": "revision_protocol/provisional_grouped_assignments.csv",
+        "sha256": "d4316e7d3a8ceec1fa5842aa7c7ccce51a6517f2a52a52504a54d028616df820",
+        "bytes": 263917
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/lung/mapping.csv",
+        "sha256": "57e7a406608c1fa0ef4e45b8c70d4ff11b2bbb6515e7a47a0bb0ee1742e54550",
+        "bytes": 111993
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/lung/traditional.npy",
+          "sha256": "25e4c9b33496866cc6acc7199828518ce74cde24a508b6f83474e7736833f05f",
+          "bytes": 230784
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/lung/esm2.npy",
+          "sha256": "0cfa1287ab4396e41f77e02fe507e74d9ec13e9b6f5a4d8e91d7c01513b3bb76",
+          "bytes": 4613248
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/lung/protbert.npy",
+          "sha256": "c963904ed234e465ce0d84b95107660afaa788020729738827cf55ad825e7a46",
+          "bytes": 3690624
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/lung/progen2.npy",
+          "sha256": "b230a0a6e7663948c410132f878430e3b966d99aeb89465b1d94c1638adad7fd",
+          "bytes": 3690624
+        }
+      }
+    },
+    {
+      "task": "hemopi2",
+      "rows": 1926,
+      "dataset": {
+        "path": "revision_data/hemopi2_audit/hemopi2_benchmark_v1.csv",
+        "sha256": "488b5b7af9b2073094536bdad8446d40203cbba464890d51a413ad90d37b30b2",
+        "bytes": 152405
+      },
+      "grouped_assignments": {
+        "path": "revision_data/hemopi2_audit/proposed_grouped_assignments.csv",
+        "sha256": "047cffe32206708c8fb056b1b725fe2bd381334328cff4439c650764c38b78d0",
+        "bytes": 246597
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/hemopi2/mapping.csv",
+        "sha256": "d112d22959a654c513f188e79d2dc778aed423edc20f3b868a425a567a1974db",
+        "bytes": 264967
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/hemopi2/traditional.npy",
+          "sha256": "4f1a0582d9a9fb248f760568fef6e1edea7587de33459e1f890e1a308f169bde",
+          "bytes": 493184
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/hemopi2/esm2.npy",
+          "sha256": "a2f4595ebddd367f05b5e6fabd520b44fd80eb94fd220c0318ba53b9dd162d00",
+          "bytes": 9861248
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/hemopi2/protbert.npy",
+          "sha256": "ebba891c3720998736ab88c04adcb26d6f42b74474dfcafd94b477105d8c13e8",
+          "bytes": 7889024
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/hemopi2/progen2.npy",
+          "sha256": "a4e12195761e5d68128a44b1de09abcab9ba857c60e48b6fe99212baaa7944dd",
+          "bytes": 7889024
+        }
+      }
+    },
+    {
+      "task": "anticp2",
+      "rows": 1722,
+      "dataset": {
+        "path": "revision_data/benchmark_batch01/anticp2/benchmark_v1.csv",
+        "sha256": "8563b936f3183b573cf7cb4bebe208d2ec1db78ec86ead51bc05cae0fe838652",
+        "bytes": 138201
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch01/anticp2/grouped_assignments.csv",
+        "sha256": "dd3bfc23d0b8e90f4cb5b53b3af2dc6b2f0f471f8716fcae5d4509f9785aa7bb",
+        "bytes": 194655
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/anticp2/mapping.csv",
+        "sha256": "3bfc3ebd13db0550cb31ac180e28fbef02cd65685e87f441d0b8feb85ffcb444",
+        "bytes": 281394
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/anticp2/traditional.npy",
+          "sha256": "9908839e00f0c0d779abfe8a45ad00986e5a7271bf444962a35b487442923633",
+          "bytes": 440960
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/anticp2/esm2.npy",
+          "sha256": "aff72371a0379429c36f23591dbb0bc73b46c138e04802416351fa99b82fc4a5",
+          "bytes": 8816768
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/anticp2/protbert.npy",
+          "sha256": "9b264443516625703fa92caafcfffce3db6ea43a9fee643df52ba2f3193ba31e",
+          "bytes": 7053440
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/anticp2/progen2.npy",
+          "sha256": "1c2786fad8885255967acfb432b959480a691b95e42c02483d1d37c6c58478bc",
+          "bytes": 7053440
+        }
+      }
+    },
+    {
+      "task": "grisoni_breast",
+      "rows": 947,
+      "dataset": {
+        "path": "revision_data/benchmark_batch01/grisoni_breast/benchmark_v1.csv",
+        "sha256": "a4e9aa9891745a1c30cf058661bdb7fbe3b8c9da967d3e687145c2e564ef5905",
+        "bytes": 65249
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch01/grisoni_breast/grouped_assignments.csv",
+        "sha256": "4f23a713187c72966202b7b5dfd271b2a1a3d5ceead86f39f325a53d823fdff6",
+        "bytes": 107080
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/grisoni_breast/mapping.csv",
+        "sha256": "6995c30721bac531a28762ebc3e3801837479d67fe0f53cf7e2c0a792a0689b3",
+        "bytes": 150116
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/grisoni_breast/traditional.npy",
+          "sha256": "61428d0e8d68786a848690c4f02975f5ab59a78eaa86bf0898bc66136d8a9eb5",
+          "bytes": 242560
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/grisoni_breast/esm2.npy",
+          "sha256": "48a877b1e664b976cf8681b24a786f9ae27e8fee91cdba11a1b5b79f0256c7fb",
+          "bytes": 4848768
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/grisoni_breast/protbert.npy",
+          "sha256": "93824dd5ce49b7db138bde71183c6027276316e53faec7b99b0f77cc29887785",
+          "bytes": 3879040
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/grisoni_breast/progen2.npy",
+          "sha256": "1d33702492e0eb5e4deb248b13957c270b74765c142b8d4d82f586b700e44e76",
+          "bytes": 3879040
+        }
+      }
+    },
+    {
+      "task": "antiangiopred",
+      "rows": 268,
+      "dataset": {
+        "path": "revision_data/benchmark_batch01/antiangiopred/benchmark_v1.csv",
+        "sha256": "bb4074aaa7294f68a864785a8b759500cf9ef4b80f58303bc5206e11d70e7841",
+        "bytes": 23590
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch01/antiangiopred/grouped_assignments.csv",
+        "sha256": "6b0c390b1d1119a5b86704179c9a91770ab9d61c7c34fd2443f97d070158a5fb",
+        "bytes": 30353
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/antiangiopred/mapping.csv",
+        "sha256": "b943adb5556227874c4e84e896f355645b80a985fa754829b66df6728864bee6",
+        "bytes": 47318
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/antiangiopred/traditional.npy",
+          "sha256": "b314a8312382af2b04022fd1072872128aeba3e3a30fad6b51cacbb3944a6964",
+          "bytes": 68736
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/antiangiopred/esm2.npy",
+          "sha256": "5c0f8143dee17f3e038612c9ad000de4a9c084aa42d2f5e25b247d917642f261",
+          "bytes": 1372288
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/antiangiopred/protbert.npy",
+          "sha256": "67cff922e446c64023110f300cda66a5a14339e7bb7bd5f9913d58374a862f12",
+          "bytes": 1097856
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/antiangiopred/progen2.npy",
+          "sha256": "c17db80ebb74c5749f29f6570447a1ffe27a41c42620cadc4cf6bdb17283264c",
+          "bytes": 1097856
+        }
+      }
+    },
+    {
+      "task": "aippred",
+      "rows": 4194,
+      "dataset": {
+        "path": "revision_data/benchmark_batch02/aippred/benchmark_v1.csv",
+        "sha256": "eca0c6d377326834050f8d40bab026c0c1b1ce07ec0b86c3a695764c056027b4",
+        "bytes": 298034
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch02/aippred/grouped_assignments.csv",
+        "sha256": "df8076799ab2b34ddb2cd22a025477a69189af9513ca141985da7dc94bcb55e1",
+        "bytes": 473991
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/aippred/mapping.csv",
+        "sha256": "1941de8e64c21bb4910cafd3b28d839005af3f4cb9087f10b46630cf43f5f3d1",
+        "bytes": 649080
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/aippred/traditional.npy",
+          "sha256": "8bf6516fbb29d1cd75f453c8afaa7a6951a57b22d77a777c8e56db8856d77e4a",
+          "bytes": 1073792
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/aippred/esm2.npy",
+          "sha256": "7d1bdb4f2b80f1815828b8c3c8e072e26f6355a96ec273f238d90072ae7ab0ae",
+          "bytes": 21473408
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/aippred/protbert.npy",
+          "sha256": "87be8a763c01acf753e45357ecf6a7f1a41558dfaa34eb676671a8e6135407a0",
+          "bytes": 17178752
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/aippred/progen2.npy",
+          "sha256": "3acc89803dc5641ffcbe5d1ddc75b4d878a1790661bb199eca93cd6e514a6e4f",
+          "bytes": 17178752
+        }
+      }
+    },
+    {
+      "task": "sanders_cpp",
+      "rows": 145,
+      "dataset": {
+        "path": "revision_data/benchmark_batch02/sanders_cpp/benchmark_v1.csv",
+        "sha256": "1f82796f43e41d1479f822440d8ae372954c6e7387443aa09213a76d42e27d5a",
+        "bytes": 12046
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch02/sanders_cpp/grouped_assignments.csv",
+        "sha256": "dd4312709b46699835a02a8ae77faf1d913d3e285b308a3cc96974d8ac896a32",
+        "bytes": 16454
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/sanders_cpp/mapping.csv",
+        "sha256": "f1abd6102d3a45f4e4f99a0552c35c6fcaca10d58ea9a5c011083134e65eaeb5",
+        "bytes": 24554
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/sanders_cpp/traditional.npy",
+          "sha256": "9a7fb99b0d35a28a14093785b803cfcdf8f8194695f62149ac780277409f88be",
+          "bytes": 37248
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/sanders_cpp/esm2.npy",
+          "sha256": "4fd7a78cf5ac3d20cc9519eedae00932d0e539b739e8f9b7790b7badea0c676a",
+          "bytes": 742528
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/sanders_cpp/protbert.npy",
+          "sha256": "5108825bafd9aad0ca51407b0e496c80fface30a76b2d3ec99b4b61a2d8362aa",
+          "bytes": 594048
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/sanders_cpp/progen2.npy",
+          "sha256": "292d0f9415e37d2b9b558bc92ee1dbe52a45efdbbc92b422d7055f83cc4ea53b",
+          "bytes": 594048
+        }
+      }
+    },
+    {
+      "task": "idppiv",
+      "rows": 1316,
+      "dataset": {
+        "path": "revision_data/benchmark_batch02/idppiv/benchmark_v1.csv",
+        "sha256": "15ec8cb323e62d9a42a604b15f5f88143a40668653d33d0bd0bf51a8f21ca8bf",
+        "bytes": 92987
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch02/idppiv/grouped_assignments.csv",
+        "sha256": "c4792f647fd0f922698aa728b8a809981edfe9f1e9bf9ac50d0850430a77fe9b",
+        "bytes": 148777
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/idppiv/mapping.csv",
+        "sha256": "407e50f95aa185c5186248d540ff7d7458bad24e5bb30cd1fb029c4feaaebf9a",
+        "bytes": 199800
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/idppiv/traditional.npy",
+          "sha256": "d335dd1e381fac1e61e235b9a160b3f78690f5c42c3afc934e38824d495373ba",
+          "bytes": 337024
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/idppiv/esm2.npy",
+          "sha256": "3615cda4d821e4d21471c4142a65232d76a0ac421107a90b43c1f8e2c198ce24",
+          "bytes": 6738048
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/idppiv/protbert.npy",
+          "sha256": "72d82198d699f2dcdf5080fba2c7d3b1634effb2a297d4c5486ac8df27881205",
+          "bytes": 5390464
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/idppiv/progen2.npy",
+          "sha256": "1640074818b7f3010b901594ae258ff36c45d47a334d69cfe35719dd49e5c746",
+          "bytes": 5390464
+        }
+      }
+    },
+    {
+      "task": "ahtpin",
+      "rows": 736,
+      "dataset": {
+        "path": "revision_data/benchmark_batch02/ahtpin/benchmark_v1.csv",
+        "sha256": "b66aaf62ebb263ceedc84e07d8b564ecc2140a48710d227aa2b13d786b17c0e6",
+        "bytes": 48816
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch02/ahtpin/grouped_assignments.csv",
+        "sha256": "5038f36a24e01c605de8b958ba48b42fa31a96aca0d6abff959a71cce872c13a",
+        "bytes": 83237
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/ahtpin/mapping.csv",
+        "sha256": "2b5b8561add6744a89010de21b47b7e5bfb30c4272cae5c98438cf58a59f3c17",
+        "bytes": 108358
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/ahtpin/traditional.npy",
+          "sha256": "e78da3512c085298adc29a810c590be73411faa1a9bd22e7873e1e79bbd2d924",
+          "bytes": 188544
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/ahtpin/esm2.npy",
+          "sha256": "a3cf0c4a51748ea63463e676a0686e0e4d53b6451b13686d9e918a0efd206716",
+          "bytes": 3768448
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/ahtpin/protbert.npy",
+          "sha256": "7ee6798b3d49205b9172cd33000f178ed61793bf2b36fb4160de34f633fdca0a",
+          "bytes": 3014784
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/ahtpin/progen2.npy",
+          "sha256": "9e941ebb2b11f1fee387e99bc285b089f03a8d4739a8c167398573a214737ac6",
+          "bytes": 3014784
+        }
+      }
+    },
+    {
+      "task": "nonfouling",
+      "rows": 17178,
+      "dataset": {
+        "path": "revision_data/benchmark_batch02/nonfouling/benchmark_v1.csv",
+        "sha256": "617374f1950c00994d37507a1af6b0cf56f30efff4c8953966a1c695201e1dc5",
+        "bytes": 2663339
+      },
+      "grouped_assignments": {
+        "path": "revision_data/benchmark_batch02/nonfouling/grouped_assignments.csv",
+        "sha256": "269a5e7c024e78bbc37fc06c83e4754eaf71c4348d5f82c09d9f301b459d3bc1",
+        "bytes": 2012968
+      },
+      "mapping": {
+        "path": "revision_embeddings/feature_release_v2/tasks/nonfouling/mapping.csv",
+        "sha256": "eafded0ba55550c724cca6df5942c6eb462c3736a5294c22b202e029e5e2f004",
+        "bytes": 4156088
+      },
+      "matrices": {
+        "traditional": {
+          "path": "revision_embeddings/full_extraction/tasks/nonfouling/traditional.npy",
+          "sha256": "41b6be9f051a9c48aa058a5bb02f3b2d916333ec38b9cf24defa6b25b45d24b9",
+          "bytes": 4397696
+        },
+        "esm2": {
+          "path": "revision_embeddings/full_extraction/tasks/nonfouling/esm2.npy",
+          "sha256": "4e8d43b4e381a211d34af8163bd47a2b032d2bc05d5103b3873bba2aebb981df",
+          "bytes": 87951488
+        },
+        "protbert": {
+          "path": "revision_embeddings/full_extraction/tasks/nonfouling/protbert.npy",
+          "sha256": "7e4965e56d889633528db0736e0194d70e2dfcf19a4ddac204c72d0fc02d7723",
+          "bytes": 70361216
+        },
+        "progen2": {
+          "path": "revision_embeddings/feature_release_v2/tasks/nonfouling/progen2.npy",
+          "sha256": "cee8ce7465ea36047a26a4e945fb19ef190f65383ef509c959712de0b78b190d",
+          "bytes": 70361216
+        }
+      }
+    }
+  ],
+  "representations": {
+    "traditional": {
+      "unique_matrix": {
+        "path": "revision_embeddings/full_extraction/cache/traditional/unique_vectors.npy",
+        "sha256": "c975792920ef10917f6c7430e729c1717598e9dfa9d50c087548fb42625eb9c7",
+        "bytes": 6968448
+      },
+      "extraction": {
+        "device": "cpu",
+        "batch_size": 512,
+        "width": 32,
+        "output_dtype": "float64",
+        "columns": [
+          "length",
+          "AAC_A",
+          "AAC_C",
+          "AAC_D",
+          "AAC_E",
+          "AAC_F",
+          "AAC_G",
+          "AAC_H",
+          "AAC_I",
+          "AAC_K",
+          "AAC_L",
+          "AAC_M",
+          "AAC_N",
+          "AAC_P",
+          "AAC_Q",
+          "AAC_R",
+          "AAC_S",
+          "AAC_T",
+          "AAC_V",
+          "AAC_W",
+          "AAC_Y",
+          "molecular_weight",
+          "net_charge_pH7_4",
+          "isoelectric_point",
+          "aromaticity",
+          "instability_index",
+          "mean_eisenberg_hydrophobicity",
+          "hydrophobic_moment",
+          "charge_density",
+          "aliphatic_index",
+          "boman_index",
+          "hydrophobic_ratio"
+        ],
+        "definitions": "Original script steps 16\u201321: length and fractional AAC, Biopython ProtParam, modlamp Eisenberg global/moment (100 degrees) and unmodified GlobalDescriptor defaults.",
+        "prior_lung_tolerance": {
+          "atol": 1e-10,
+          "rtol": 1e-10
+        }
+      }
+    },
+    "esm2": {
+      "unique_matrix": {
+        "path": "revision_embeddings/full_extraction/cache/esm2/unique_vectors.npy",
+        "sha256": "792813e6ee2be88d37d2adf17257a5d925405015d24d41d71746114d74fd2a66",
+        "bytes": 139366528
+      },
+      "extraction": {
+        "device": "cuda:0",
+        "batch_size": 64,
+        "width": 1280,
+        "output_dtype": "float32",
+        "model_dtype": "float16",
+        "snapshot": "models/huggingface_cache/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c",
+        "revision": "08e4846e537177426273712802403f7ba8261b6c",
+        "repository": "facebook/esm2_t33_650M_UR50D",
+        "files": {
+          "config.json": "539095c22efc52a09d6147074ba4ca119f76a890df5901213b2b55f7d2f96b2b",
+          "model.safetensors": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "tokenizer": "AutoTokenizer from snapshot; unchanged sequence; right padding and CLS/EOS; no truncation",
+        "attention": "Original AutoModel default for installed runtime",
+        "pooling": "Last hidden state; slice 1:valid_token_count-1; mean in float16 then cast float32",
+        "parity": {
+          "atol": 0.012,
+          "rtol": 0.005,
+          "minimum_cosine": 0.9999
+        }
+      }
+    },
+    "protbert": {
+      "unique_matrix": {
+        "path": "revision_embeddings/full_extraction/cache/protbert/unique_vectors.npy",
+        "sha256": "134a79272eef5a9c611eea0fad4b67c5f96499816a0043582fa0ea8efcbe6f0a",
+        "bytes": 111493248
+      },
+      "extraction": {
+        "device": "cuda:0",
+        "eligibility": "GPU must pass the predeclared Step 14 panel check; otherwise CPU is a separate contract",
+        "batch_size": 64,
+        "width": 1024,
+        "output_dtype": "float32",
+        "model_dtype": "float32",
+        "revision": "7a894481acdc12202f0a415dd567f6cfdb698908",
+        "converted_snapshot": "revision_embeddings/full_extraction/protbert_gpu_snapshot",
+        "files": {
+          "config.json": "44c1e1229d520841e5b29f1dd2292595219061daf0c5f5dacb4f68d1272d69a3",
+          "model.safetensors": "a611a20893f86371f15a72728f01e6bf277c0d29ad1d9afe9e4032f8895efc84",
+          "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+          "tokenizer_config.json": "73f5e97ab29042bac49dc96f7b8a7a790994509bbd2fe3e9cd4f59affc46c2ce",
+          "vocab.txt": "7ea18f4fe3a796c1146f9830d50334a251f368db96bdd0606e78846ca3a30607"
+        },
+        "source_weights_sha256": "6ea3edd26cfefc3111176100ee2a027ed510f9c86b63e5b53a2a050b59f2af9d",
+        "conversion": "Lossless float32 encoder-only safetensors reserialization with official bert. prefix stripped",
+        "tokenizer": "BertTokenizer with ASCII residue spacing; do_lower_case=false; right padding; no truncation",
+        "max_residues": 2046,
+        "attention": "eager; TF32 disabled",
+        "pooling": "Arithmetic mean of final hidden states at attended, non-special residue positions only",
+        "parity": {
+          "atol": 0.0002,
+          "rtol": 2e-05,
+          "minimum_cosine": 0.99999
+        }
+      }
+    },
+    "progen2": {
+      "unique_matrix": {
+        "path": "revision_embeddings/feature_release_v2/cache/progen2/unique_vectors.npy",
+        "sha256": "82c4b87d3c3d9e46ed3279fc3a8412d15e4197e458fb4e5d326a0f64307fcbf0",
+        "bytes": 111493248
+      },
+      "extraction": {
+        "panel_spec_sha256": "da1f77c1637973b52bbd0fa67f9440afa43dce6fd94d5c7f0ecfbb5821fd9565",
+        "step15_manifest_sha256": "618232228cb8cb55e6272350042f3401d822e04b0841dd6c3372dd815c633cad",
+        "cache_index_sha256": "fa95c5084a411074c266c037be2f83dcb31c325e273154f8f97f342da2680157",
+        "task_mapping_sha256": "776da6d3924f7d153d18f19ca924f855930bf8ee389437e0e0b76828e3b5ba35",
+        "implementation_sha256": "f4d75fd64f0e2d2bd7f7c66b86784f2a7d6416ee65783f1058db8dc08226b73c",
+        "atomic_helpers_sha256": "7f787cbd8fbf9001025dad46d92f5954faccf1a743344f8d4dcdeddb3465d8cd",
+        "execution": {
+          "python": "3.11.16",
+          "torch": "2.14.0+cpu",
+          "transformers": "4.40.2",
+          "tokenizers": "0.19.1",
+          "cpu_threads": 6,
+          "initial_batch_size": 64,
+          "deterministic": true,
+          "numpy": "2.4.6"
+        },
+        "extraction": {
+          "repository": "https://github.com/salesforce/progen",
+          "official_commit": "c27a419c234a0997923761e1fe7daffcebf0eaf5",
+          "checkpoint": "progen2-small",
+          "source": "https://storage.googleapis.com/sfr-progen-research/checkpoints/progen2-small.tar.gz",
+          "source_generation": "1655759177642420",
+          "upstream_md5": "a36f592790680d7fd7c5cc797d3b8118",
+          "pinned_sha256": {
+            "official_code.zip": "fda727f28592fb2131ed23b93a20318790ad66a5a6aede1c8ef095acfece4a2d",
+            "progen2-small.tar.gz": "a6e1a77ff52f47dd53c08b819cb7fe9bfb4ff2965a9df6354f15e718f0a5e7b0",
+            "checkpoint/config.json": "342043fccffdd69c2c0ad126d99a40cc67fb4722625dc0efc123044ecf61c198",
+            "checkpoint/pytorch_model.bin": "8226a310edda873003b7ea50396d9be0195e34986b98392f79b5f782b67e3f05",
+            "official_code/progen2/tokenizer.json": "8ac86201ab942b4a80b43e0b154c320b0c1fadda77763213a69beec68240a414",
+            "official_code/LICENSE.txt": "f451d0942df3189ddc86d8733a38a171881028e283ad87d9f8ff26cf01895e0f"
+          },
+          "panel_sha256": "683de80a36bd8a0939f797fd462b7b7449a6b897561518e0dfa29731f9449ed3",
+          "dimension": 1024,
+          "max_total_tokens": 1024,
+          "max_residues": 1022,
+          "residue_tokenization": "literal 1 + contiguous sequence + literal 2; no added tokens",
+          "literal_boundary_token_ids": [
+            3,
+            4
+          ],
+          "right_pad_id": 0,
+          "attention": "causal",
+          "pooling": "mean over residue positions only from final normalized transformer hidden state",
+          "dtype": "float32",
+          "device": "cpu",
+          "cpu_threads": 6,
+          "use_cache": false,
+          "tolerance": {
+            "atol": 0.0002,
+            "rtol": 2e-05
+          },
+          "python": "3.11.16",
+          "torch": "2.14.0+cpu",
+          "transformers": "4.40.2",
+          "tokenizers": "0.19.1"
+        }
+      }
+    }
+  },
+  "software": {
+    "step15": {
+      "python": "3.11.15",
+      "platform": "Windows-10-10.0.22631-SP0",
+      "torch": "2.5.0+cu121",
+      "cuda_build": "12.1",
+      "numpy": "2.4.6",
+      "transformers": "5.15.0",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0",
+      "biopython": "1.88",
+      "modlamp": "4.3.2",
+      "psutil": "7.2.2"
+    },
+    "progen2": {
+      "python": "3.11.16",
+      "torch": "2.14.0+cpu",
+      "transformers": "4.40.2",
+      "tokenizers": "0.19.1",
+      "cpu_threads": 6,
+      "initial_batch_size": 64,
+      "deterministic": true,
+      "numpy": "2.4.6"
+    }
+  },
+  "no_dataset_fitted_preprocessing": true,
+  "historical_pilot": {
+    "included_in_revised_benchmark": false,
+    "config": {
+      "path": "revision_runs/step06_svm_pilot/pilot_config_v1.json",
+      "sha256": "aa29c11302a38428ed04862eecada57adae5086c0b5a944a22b5ec118ac1a882",
+      "bytes": 8138
+    }
+  },
+  "qc_exceptions": [
+    {
+      "representation": "esm2",
+      "task": "lung",
+      "peptide_ids": [
+        "744",
+        "878"
+      ],
+      "resolution": "Batch-layout numerical variation reproduced with identical residue tokenization and pooling semantics. Freeze consistently regenerated Step 15 vectors. Historical tolerance unchanged. Downstream impact unmeasured.",
+      "report": {
+        "path": "revision_embeddings/feature_release_v2/esm2_batch_variation_report.md",
+        "sha256": "98acd111a9fe9d8656af0e112a5c5c3e204b50cac016a8a7bbbe15d12d15dadb",
+        "bytes": 3558
+      },
+      "measurements": {
+        "path": "revision_embeddings/feature_release_v2/esm2_flagged_rows.csv",
+        "sha256": "0b837aa21dd8b26cebacd2e5ca440235081bcc5e9f3649e7096842e4d2762aa5",
+        "bytes": 555
+      }
+    }
+  ],
+  "required_checks": {
+    "all_four_matrices": {
+      "path": "revision_embeddings/feature_release_v2/cross_representation_qc.csv",
+      "sha256": "8b813d1a4b41d6357c9105b150cf079cf9d6060bf5694474822cd8c401f55861",
+      "bytes": 4738
+    },
+    "progen2": {
+      "path": "revision_embeddings/feature_release_v2/progen2_full_extraction_qc.md",
+      "sha256": "1b7e180acb7852d41119e748415d854fd64022ff47a487a4c8bc95defd1d26c6",
+      "bytes": 2042
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "run_manifest_sha256": "020429dcb9d3e2a380daff7b743ca12fcc7f83059295a7cab6832a7b5e5317ec",
+  "recoveries": [
+    {
+      "key": [
+        "ahtpin",
+        4,
+        "svm",
+        "protbert"
+      ],
+      "preserved_failed_publication": {
+        "path": "revision_runs/step18_grouped_nested_cv/publication_failures/ahtpin_4_svm_protbert_e0a2a8fd962244789e86c117d333d7bc/production_receipt.json",
+        "sha256": "f70f3c5e71a15ab13d870976fa13e29054ebf1318832da62e533864cfa675f30"
+      },
+      "worker_log": {
+        "path": "revision_runs/step18_grouped_nested_cv/publication_failures/ahtpin_4_svm_protbert_e0a2a8fd962244789e86c117d333d7bc/worker.log",
+        "sha256": "3d57691eb3fbf36edb074877703a2a6babdec314b17752e220eb1dd9c8a7c8fa"
+      },
+      "sealed_attempt": {
+        "path": "revision_runs/step18_grouped_nested_cv/attempts/ahtpin_4_svm_protbert_1571094b1f5a4e1a9b1f2fa9d3c145bc/svm/protbert/production_receipt.json",
+        "sha256": "bc209368327032a539c5125cd8250db7072762994f8ba173afd0bd30c4501d23"
+      },
+      "recovered_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/ahtpin/4/svm/protbert/production_receipt.json",
+        "sha256": "bc209368327032a539c5125cd8250db7072762994f8ba173afd0bd30c4501d23"
+      },
+      "verified_matching_files": {
+        "calibration_rows.jsonl": "ccb94db45f8c4851c3f00f5ac62bb23c21031b85628e4493e3bf3ef8eb758ce9",
+        "calibrator.jsonl": "922056937ca496c9c623e4ac2e5b2902405531588a49f800cfaab5c473942cb4",
+        "fitted_model.joblib": "ff53a7d32694800028155cdbeadf09064bd7653d9c0fc7a54c5f70e58f27487a",
+        "fit_lineage.jsonl": "25581ebb810c887330c8936042353a23ae465136e265987c95f9df5b7bb55bcf",
+        "metrics.json": "4e590b52c4d89ac80a1a47f5de4b0713e69ab856bb203c71556b4d9c42483b92",
+        "outer_predictions.csv": "53aa07fc5c034371edd8846d81c87a7aa70565a84ea71d3bfdb0a660f7e8bc3c",
+        "pca.jsonl": "289eb63ad3a3afe4f651a03a3a9a6c5593369db7c2ee894e18730fd9e3c6f664",
+        "production_fit_lineage.jsonl": "a764bbb1325cda2428aedf0cfa1afef1448a6d42183e8f27d66ce7b512b1b17d",
+        "production_predictions.csv": "3d1442007810c42a49ad5147c47de9edd6375008de7036705a68fcaccb185bc4",
+        "selected_configuration.jsonl": "fa4645c2103362101e49fe3714824abbe9f65914873cbfc75f381f288ea6e939",
+        "status.json": "59122295b259f67b7933d10c629b4573ff5b282afc8f554b791f8b2810def00d",
+        "tuning_candidate.jsonl": "2000243a65e11c51465051cc90b31f9fdcf750463afa82a9cf96a1774a6f26e4",
+        "warnings.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "key": [
+        "antiangiopred",
+        1,
+        "rf",
+        "progen2"
+      ],
+      "preserved_failed_publication": {
+        "path": "revision_runs/step18_grouped_nested_cv/publication_failures/antiangiopred_1_rf_progen2_5909f29f89654dd2a08f5b3f6f5df113/production_receipt.json",
+        "sha256": "ca8eba37e63eb0053cf28b68efc7bb447f2599f7f782eb5909879107fe872c8f"
+      },
+      "worker_log": {
+        "path": "revision_runs/step18_grouped_nested_cv/publication_failures/antiangiopred_1_rf_progen2_5909f29f89654dd2a08f5b3f6f5df113/worker.log",
+        "sha256": "f64cab049dcdedd88786944604ba7c9819208bc6bbe753a473bcc06b5a845b62"
+      },
+      "sealed_attempt": {
+        "path": "revision_runs/step18_grouped_nested_cv/attempts/antiangiopred_1_rf_progen2_ad1b8bbb47e54b8baef8efaf6bcc228a/rf/progen2/production_receipt.json",
+        "sha256": "86c81bcdfa5dba52dd573f13553c7c522437cf8a11127fb080d810338f786937"
+      },
+      "recovered_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/antiangiopred/1/rf/progen2/production_receipt.json",
+        "sha256": "86c81bcdfa5dba52dd573f13553c7c522437cf8a11127fb080d810338f786937"
+      },
+      "verified_matching_files": {
+        "fitted_model.joblib": "c52457cd9ee91a28b430e2fcf3333e7ccaa389cf1c02f67e4f3576d4b13a40ab",
+        "fit_diagnostics.jsonl": "029941851ed247c08503150f0c74df73107215055dd5f0477a48ff239f32cab5",
+        "fit_lineage.jsonl": "4d444071cffd75d64e1cb147faf5ac24d0ba3daca660a43b4d2a5c8df8742d67",
+        "inner_fold_score.jsonl": "f28cb7a9c01debc36cb8009311eaf4270352fb6656a3ce727ac99a695f745347",
+        "metrics.json": "f0b856d1ae16154eff7b615426a5fc9cf97f107ccea7f9d31aa68c9417ce3f99",
+        "outer_predictions.csv": "4d09c023bf105575752e2fb01998ded7cad43e38adf9eb1dd2eb31ec53f23b97",
+        "production_fit_lineage.jsonl": "94b50048d2298b8fcb7e24a03395fc314eb6d44bbaff46f97ab9f3d1fcbbe9df",
+        "production_predictions.csv": "f3626b33acc3ee69927107d9bbc14b0e7a96873df650d422580807d6a55a6e54",
+        "selected_configuration.jsonl": "1b719123bac4140ba062fe13929bb8a19751fdda127523c49d35fc40a20697bd",
+        "status.json": "05bf0100850736df5286815c7d61a5183d62cfa084640027623618889f2139d8",
+        "tuning_candidate.jsonl": "2e31938d345a59cfca669d629630e3a279f964bffda849e437640b52c84db9e0",
+        "warnings.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "key": [
+        "lung",
+        4,
+        "svm",
+        "protbert"
+      ],
+      "preserved_failed_publication": {
+        "path": "revision_runs/step18_grouped_nested_cv/publication_failures/lung_4_svm_protbert_b07734a0aec74cd5a83a28851a1c9f9a/production_receipt.json",
+        "sha256": "13933a01ee0d4d643250ecc8fe58c55e6bd42ba9c8acc6005622981593993917"
+      },
+      "worker_log": {
+        "path": "revision_runs/step18_grouped_nested_cv/publication_failures/lung_4_svm_protbert_b07734a0aec74cd5a83a28851a1c9f9a/worker.log",
+        "sha256": "5e9e9c66139625eb3afa2c9ff3732fa9a1a891e1cdfc42cfb0518a62676a7dc5"
+      },
+      "sealed_attempt": {
+        "path": "revision_runs/step18_grouped_nested_cv/attempts/lung_4_svm_protbert_54acaa04c7314854a168723a010cac41/svm/protbert/production_receipt.json",
+        "sha256": "1211a7542127b4d29ed10ea48cc2f8471d8988103e662ad26ceb84717004e35f"
+      },
+      "recovered_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/lung/4/svm/protbert/production_receipt.json",
+        "sha256": "1211a7542127b4d29ed10ea48cc2f8471d8988103e662ad26ceb84717004e35f"
+      },
+      "verified_matching_files": {
+        "calibration_rows.jsonl": "e4a6d653bff1d3221aa74c04280d07accb3a64805bb3d482a5f8e879ece3e570",
+        "calibrator.jsonl": "12d7c2e56cb07cd2d049729afed431686472f76fe03a9b81f0e8b8f99251da0f",
+        "fitted_model.joblib": "95dc193f24b690f24b24acdd0385e343eb5fc026de621db9220dbdf055e2de7b",
+        "fit_lineage.jsonl": "cb1423833f877fd319c5a344212c40863b09a13bb5ecf922335d26a40b4966a5",
+        "metrics.json": "b41ad6e12e1c55a8c1cb86c96e23e78fee79cf15984233e1ef26a121413cb181",
+        "outer_predictions.csv": "46fcd0a11ae3e6ebeea0194f97accd992638f4e5f5dc80995dedb53f830f1fe7",
+        "pca.jsonl": "36540ac487d625ce6268c161f5df406e2d3edcb4cffb12cd76a4b636287d4cbf",
+        "production_fit_lineage.jsonl": "080a54b4b69698a051db8ade06429ff6c40d74f370fd0ef9f72896b37ee5c085",
+        "production_predictions.csv": "6bc7a6dea370c202c62940853a53f297ecbc358534ec189334c20eef4aad8cff",
+        "selected_configuration.jsonl": "d47e4e6d86a50403c19387fabf55eac965681a2f6a0f07419ffced010c6bd029",
+        "status.json": "121825efddfb683fd929fe05c003b7dddb4a89efd0da26c3f04fefdb77856999",
+        "tuning_candidate.jsonl": "afe7922b3df9be4c29c8df2eaaebed61b0ed839606c14c63cbfee483e9ec40c3",
+        "warnings.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

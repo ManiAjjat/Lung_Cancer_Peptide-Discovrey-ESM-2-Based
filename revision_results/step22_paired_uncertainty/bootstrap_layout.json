@@ -1,0 +1,145 @@
+{
+  "differences_axes": [
+    "attempt",
+    "classifier",
+    "comparison",
+    "scope",
+    "metric"
+  ],
+  "reasons_axes": [
+    "attempt",
+    "classifier_representation",
+    "fold_or_pooled",
+    "metric"
+  ],
+  "models": [
+    [
+      "lr",
+      "traditional"
+    ],
+    [
+      "lr",
+      "esm2"
+    ],
+    [
+      "lr",
+      "protbert"
+    ],
+    [
+      "lr",
+      "progen2"
+    ],
+    [
+      "svm",
+      "traditional"
+    ],
+    [
+      "svm",
+      "esm2"
+    ],
+    [
+      "svm",
+      "protbert"
+    ],
+    [
+      "svm",
+      "progen2"
+    ],
+    [
+      "rf",
+      "traditional"
+    ],
+    [
+      "rf",
+      "esm2"
+    ],
+    [
+      "rf",
+      "protbert"
+    ],
+    [
+      "rf",
+      "progen2"
+    ],
+    [
+      "xgb",
+      "traditional"
+    ],
+    [
+      "xgb",
+      "esm2"
+    ],
+    [
+      "xgb",
+      "protbert"
+    ],
+    [
+      "xgb",
+      "progen2"
+    ]
+  ],
+  "classifiers": [
+    "lr",
+    "svm",
+    "rf",
+    "xgb"
+  ],
+  "comparisons": [
+    {
+      "left": "esm2",
+      "right": "traditional",
+      "family": "primary"
+    },
+    {
+      "left": "protbert",
+      "right": "traditional",
+      "family": "primary"
+    },
+    {
+      "left": "progen2",
+      "right": "traditional",
+      "family": "primary"
+    },
+    {
+      "left": "protbert",
+      "right": "esm2",
+      "family": "secondary"
+    },
+    {
+      "left": "progen2",
+      "right": "esm2",
+      "family": "secondary"
+    },
+    {
+      "left": "progen2",
+      "right": "protbert",
+      "family": "secondary"
+    }
+  ],
+  "scopes": [
+    "mean_outer_fold",
+    "pooled_oof"
+  ],
+  "metrics": [
+    "average_precision",
+    "auroc",
+    "mcc",
+    "f1",
+    "brier_score"
+  ],
+  "fold_or_pooled": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    "pooled"
+  ],
+  "reasons": {
+    "0": "defined",
+    "1": "requires both true classes",
+    "2": "requires both true and both predicted classes",
+    "3": "no true or predicted positives"
+  },
+  "invalid_difference": "NaN. Check the two model-side reason arrays for the relevant folds or pooled slot."
+}

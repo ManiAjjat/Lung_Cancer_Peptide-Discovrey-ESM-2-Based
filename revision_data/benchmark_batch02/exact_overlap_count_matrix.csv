@@ -1,0 +1,11 @@
+task,lung,hemopi2,anticp2,grisoni_breast,antiangiopred,aippred,sanders_cpp,idppiv,ahtpin,nonfouling
+lung,901,68,147,879,0,0,0,9,0,2
+hemopi2,68,1926,299,77,0,0,11,21,0,123
+anticp2,147,299,1722,187,4,0,4,82,1,118
+grisoni_breast,879,77,187,947,0,0,0,7,0,4
+antiangiopred,0,0,4,0,268,0,0,3,0,0
+aippred,0,0,0,0,0,4194,0,345,0,0
+sanders_cpp,0,11,4,0,0,0,145,0,0,1
+idppiv,9,21,82,7,3,345,0,1316,84,14
+ahtpin,0,0,1,0,0,0,0,84,736,0
+nonfouling,2,123,118,4,0,0,1,14,0,17178

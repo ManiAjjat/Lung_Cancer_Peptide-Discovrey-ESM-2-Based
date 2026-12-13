@@ -1,0 +1,26 @@
+[
+  {
+    "classifier": "lr",
+    "outer_label_flip_same_selection_probabilities_and_lineage": true,
+    "fold_local_weights": true,
+    "fold_local_transforms": true,
+    "exact_tie_first": true,
+    "class1_extraction": true
+  },
+  {
+    "classifier": "rf",
+    "outer_label_flip_same_selection_probabilities_and_lineage": true,
+    "fold_local_weights": true,
+    "fold_local_transforms": true,
+    "exact_tie_first": true,
+    "class1_extraction": true
+  },
+  {
+    "classifier": "xgb",
+    "outer_label_flip_same_selection_probabilities_and_lineage": true,
+    "fold_local_weights": true,
+    "fold_local_transforms": true,
+    "exact_tie_first": true,
+    "class1_extraction": true
+  }
+]

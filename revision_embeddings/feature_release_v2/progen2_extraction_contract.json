@@ -1,0 +1,58 @@
+{
+  "panel_spec_sha256": "da1f77c1637973b52bbd0fa67f9440afa43dce6fd94d5c7f0ecfbb5821fd9565",
+  "step15_manifest_sha256": "618232228cb8cb55e6272350042f3401d822e04b0841dd6c3372dd815c633cad",
+  "cache_index_sha256": "fa95c5084a411074c266c037be2f83dcb31c325e273154f8f97f342da2680157",
+  "task_mapping_sha256": "776da6d3924f7d153d18f19ca924f855930bf8ee389437e0e0b76828e3b5ba35",
+  "implementation_sha256": "f4d75fd64f0e2d2bd7f7c66b86784f2a7d6416ee65783f1058db8dc08226b73c",
+  "atomic_helpers_sha256": "7f787cbd8fbf9001025dad46d92f5954faccf1a743344f8d4dcdeddb3465d8cd",
+  "execution": {
+    "python": "3.11.16",
+    "torch": "2.14.0+cpu",
+    "transformers": "4.40.2",
+    "tokenizers": "0.19.1",
+    "cpu_threads": 6,
+    "initial_batch_size": 64,
+    "deterministic": true,
+    "numpy": "2.4.6"
+  },
+  "extraction": {
+    "repository": "https://github.com/salesforce/progen",
+    "official_commit": "c27a419c234a0997923761e1fe7daffcebf0eaf5",
+    "checkpoint": "progen2-small",
+    "source": "https://storage.googleapis.com/sfr-progen-research/checkpoints/progen2-small.tar.gz",
+    "source_generation": "1655759177642420",
+    "upstream_md5": "a36f592790680d7fd7c5cc797d3b8118",
+    "pinned_sha256": {
+      "official_code.zip": "fda727f28592fb2131ed23b93a20318790ad66a5a6aede1c8ef095acfece4a2d",
+      "progen2-small.tar.gz": "a6e1a77ff52f47dd53c08b819cb7fe9bfb4ff2965a9df6354f15e718f0a5e7b0",
+      "checkpoint/config.json": "342043fccffdd69c2c0ad126d99a40cc67fb4722625dc0efc123044ecf61c198",
+      "checkpoint/pytorch_model.bin": "8226a310edda873003b7ea50396d9be0195e34986b98392f79b5f782b67e3f05",
+      "official_code/progen2/tokenizer.json": "8ac86201ab942b4a80b43e0b154c320b0c1fadda77763213a69beec68240a414",
+      "official_code/LICENSE.txt": "f451d0942df3189ddc86d8733a38a171881028e283ad87d9f8ff26cf01895e0f"
+    },
+    "panel_sha256": "683de80a36bd8a0939f797fd462b7b7449a6b897561518e0dfa29731f9449ed3",
+    "dimension": 1024,
+    "max_total_tokens": 1024,
+    "max_residues": 1022,
+    "residue_tokenization": "literal 1 + contiguous sequence + literal 2; no added tokens",
+    "literal_boundary_token_ids": [
+      3,
+      4
+    ],
+    "right_pad_id": 0,
+    "attention": "causal",
+    "pooling": "mean over residue positions only from final normalized transformer hidden state",
+    "dtype": "float32",
+    "device": "cpu",
+    "cpu_threads": 6,
+    "use_cache": false,
+    "tolerance": {
+      "atol": 0.0002,
+      "rtol": 2e-05
+    },
+    "python": "3.11.16",
+    "torch": "2.14.0+cpu",
+    "transformers": "4.40.2",
+    "tokenizers": "0.19.1"
+  }
+}

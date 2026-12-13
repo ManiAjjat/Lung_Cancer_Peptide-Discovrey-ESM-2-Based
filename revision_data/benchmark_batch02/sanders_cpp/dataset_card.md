@@ -1,0 +1,7 @@
+﻿# Sanders 2011b cell penetration
+
+**Task and label rule.** Class 1 is a known cell-penetrating peptide obtained from literature and commercial sources. Class 0 is an author-curated, known non-penetrating analogue or peptide hormone from the cited experimental literature. Taken together, these labels concern cell penetration across different cells and detection techniques. They do not encode a single quantitative uptake threshold, cargo or experimental condition. [Primary methods and Tables 7–8](https://doi.org/10.1371/journal.pcbi.1002101)
+
+**Release and audit.** The CellPPD Sanders-2011b text files match the label-specific sequence multisets of Tables 7–8 exactly. The 111 positives and 34 negatives are all retained, across 88 families. The selected task is Sanders' original unbalanced Dataset 1. The paper evaluated ten-fold CV on this dataset. It also reused the sequences in other experiments. No original fold IDs or separate holdout are available for the chosen task. Random and resampled alternatives are outside this lock. [CellPPD published archive](https://webs.iiitd.edu.in/raghava/cellppd/dataset.php)
+
+**Evaluation.** The reconstructed 5×4 design keeps related inputs together. There are 26 negative-bearing families, which supports the split but leaves modest negative counts for estimation. The source tables give literature references; raw conditions and chemical identities have not been independently reconstructed. Later CPP predictors reuse Sanders' sequences and do not add a separate task here.

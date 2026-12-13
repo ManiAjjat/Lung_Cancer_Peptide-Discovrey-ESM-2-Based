@@ -1,0 +1,11 @@
+task,published_collection,sequences,known_dependence
+lung,Grisoni 2019,901,CancerPPD; shared Grisoni PDB pool
+hemopi2,HemoPI2 2025,1926,DBAASP; Hemolytik; hemolysis lineage
+anticp2,AntiCP 2.0,1722,CancerPPD; prior ACP/AMP datasets
+grisoni_breast,Grisoni 2019,947,CancerPPD; shared Grisoni PDB pool
+antiangiopred,AntiAngioPred 2015,268,Literature/patents; Swiss-Prot source
+aippred,AIPpred 2018,4194,IEDB; PepAnno re-release
+sanders_cpp,Sanders 2011,145,Sanders tables and CellPPD mirror
+idppiv,iDPPIV-SCM 2020,1316,BIOPEP-UWM; UniDL4BioPep re-release
+ahtpin,AHTpin 2015,736,AHTPDB; BIOPEP; ACEpepDB; Swiss-Prot source
+nonfouling,PeptideBERT 2023,17178,Peptide Dashboard/Barrett; hemolysis sources

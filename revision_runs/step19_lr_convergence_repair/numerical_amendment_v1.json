@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "locked_at": "2026-12-12T02:25:16.931106+08:00",
+  "scope": [
+    [
+      "nonfouling",
+      1,
+      "lr",
+      "esm2"
+    ],
+    [
+      "nonfouling",
+      2,
+      "lr",
+      "esm2"
+    ],
+    [
+      "nonfouling",
+      3,
+      "lr",
+      "esm2"
+    ],
+    [
+      "nonfouling",
+      4,
+      "lr",
+      "esm2"
+    ],
+    [
+      "nonfouling",
+      5,
+      "lr",
+      "esm2"
+    ]
+  ],
+  "original_manifest": {
+    "path": "revision_runs/step18_grouped_nested_cv/production_run_manifest.json",
+    "sha256": "020429dcb9d3e2a380daff7b743ca12fcc7f83059295a7cab6832a7b5e5317ec"
+  },
+  "original_config": {
+    "path": "revision_runs/step17_classifier_pilot/classifier_pilot_config_v1.json",
+    "sha256": "6bca781a4c784df8afeff83d8b2be9c35f0eafc0533c2441a82db9171b037443"
+  },
+  "code": {
+    "path": "revision_runs/step19_lr_convergence_repair/repair.py",
+    "sha256": "126a2cfe59a950c0c39706b13a2122269534c3bb16ea08ee803b0c398bc875e9"
+  },
+  "installed_sources": {
+    "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\sklearn\\linear_model\\_logistic.py": "cd59941417485ba08ec5231ac685f95c83dfba97cf6d72bc554ada2b4ac264ce",
+    "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\scipy\\optimize\\_minimize.py": "f3b379cb4d5332188204c45bcebbd53d8595379fad7e8f0aa32b5fc9b79af7ee",
+    "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\scipy\\optimize\\_lbfgsb_py.py": "c4d668646f483fc043e7f158a5e5b4db729da9fa2f198e4a865e09edc676ae00"
+  },
+  "diagnosis": [
+    {
+      "outer_fold": 1,
+      "inner_fold": 3,
+      "candidate": {
+        "name": "lr_19",
+        "C": 1000,
+        "pca_variance": null
+      },
+      "inputs": 1280,
+      "n0": 8129,
+      "n1": 2178,
+      "warning": {
+        "category": "ConvergenceWarning",
+        "message": "lbfgs failed to converge after 13763 iteration(s) (status=1):\nSTOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT\n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+        "file": "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\sklearn\\linear_model\\_logistic.py",
+        "line": 599,
+        "stage": "estimator.fit",
+        "candidate": "lr_19",
+        "inner_fold": 3
+      },
+      "original_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/nonfouling/1/lr/esm2/production_receipt.json",
+        "sha256": "1e498a6861618dacb8b8f9a2145dbf03cd7616ec1af08455663d03e60976420b"
+      }
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "candidate": {
+        "name": "lr_19",
+        "C": 1000,
+        "pca_variance": null
+      },
+      "inputs": 1280,
+      "n0": 8138,
+      "n1": 2160,
+      "warning": {
+        "category": "ConvergenceWarning",
+        "message": "lbfgs failed to converge after 13728 iteration(s) (status=1):\nSTOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT\n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+        "file": "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\sklearn\\linear_model\\_logistic.py",
+        "line": 599,
+        "stage": "estimator.fit",
+        "candidate": "lr_19",
+        "inner_fold": 1
+      },
+      "original_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/nonfouling/2/lr/esm2/production_receipt.json",
+        "sha256": "dd5dbcb481fc73ee7fcae708f5b22aa43743b6d7f2c572eaa3336ef3c8af15c5"
+      }
+    },
+    {
+      "outer_fold": 3,
+      "inner_fold": 2,
+      "candidate": {
+        "name": "lr_22",
+        "C": 10000,
+        "pca_variance": null
+      },
+      "inputs": 1280,
+      "n0": 8151,
+      "n1": 2174,
+      "warning": {
+        "category": "ConvergenceWarning",
+        "message": "lbfgs failed to converge after 13751 iteration(s) (status=1):\nSTOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT\n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+        "file": "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\sklearn\\linear_model\\_logistic.py",
+        "line": 599,
+        "stage": "estimator.fit",
+        "candidate": "lr_22",
+        "inner_fold": 2
+      },
+      "original_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/nonfouling/3/lr/esm2/production_receipt.json",
+        "sha256": "e21d009b64215e12ca2722e5ceb924465851bf0ba9c1938deeb32bb788812cfe"
+      }
+    },
+    {
+      "outer_fold": 4,
+      "inner_fold": 2,
+      "candidate": {
+        "name": "lr_19",
+        "C": 1000,
+        "pca_variance": null
+      },
+      "inputs": 1280,
+      "n0": 8157,
+      "n1": 2145,
+      "warning": {
+        "category": "ConvergenceWarning",
+        "message": "lbfgs failed to converge after 13757 iteration(s) (status=1):\nSTOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT\n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+        "file": "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\sklearn\\linear_model\\_logistic.py",
+        "line": 599,
+        "stage": "estimator.fit",
+        "candidate": "lr_19",
+        "inner_fold": 2
+      },
+      "original_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/nonfouling/4/lr/esm2/production_receipt.json",
+        "sha256": "aafff3daba1746c7a0a38c72b80a06264c33a07c52249a1169ef51f20debc17e"
+      }
+    },
+    {
+      "outer_fold": 5,
+      "inner_fold": 1,
+      "candidate": {
+        "name": "lr_22",
+        "C": 10000,
+        "pca_variance": null
+      },
+      "inputs": 1280,
+      "n0": 8170,
+      "n1": 2142,
+      "warning": {
+        "category": "ConvergenceWarning",
+        "message": "lbfgs failed to converge after 13794 iteration(s) (status=1):\nSTOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT\n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+        "file": "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\Lib\\site-packages\\sklearn\\linear_model\\_logistic.py",
+        "line": 599,
+        "stage": "estimator.fit",
+        "candidate": "lr_22",
+        "inner_fold": 1
+      },
+      "original_receipt": {
+        "path": "revision_runs/step18_grouped_nested_cv/combinations/nonfouling/5/lr/esm2/production_receipt.json",
+        "sha256": "b2b280f3d88ca4f24f54b01726d46262afa1e70e17275de77190a713bbde66c1"
+      }
+    }
+  ],
+  "original_options": {
+    "maxiter": 20000,
+    "maxfun": 15000,
+    "maxls": 50,
+    "gtol": 1e-06,
+    "ftol": 1.4210854715202004e-14
+  },
+  "amendment": {
+    "maxfun": 100000,
+    "maxiter": 20000,
+    "reason": "Raise the function-evaluation cap. The solver, iteration cap, and termination tolerances are unchanged.",
+    "implementation": "Process-local interception of the existing SciPy minimize call from scikit-learn. Supply only maxfun, preserve all other arguments."
+  },
+  "validation": {
+    "tolerances": {
+      "objective": 1e-12,
+      "coefficient": 1e-10,
+      "decision": 1e-10,
+      "probability": 1e-12
+    },
+    "panel": [
+      [
+        1,
+        1,
+        "lr_01"
+      ],
+      [
+        2,
+        2,
+        "lr_08"
+      ],
+      [
+        3,
+        1,
+        "lr_16"
+      ]
+    ],
+    "selection": "One previously converged actual inner fit per preprocessing setting, selected by fixed candidate IDs and prefix membership."
+  },
+  "execution": {
+    "workers": 5,
+    "full_research": true,
+    "reuse_inner_fits": false
+  },
+  "success": "Require solver status zero and all 24 candidates with four finite inner APs, plus converged refit; one locked amendment only."
+}

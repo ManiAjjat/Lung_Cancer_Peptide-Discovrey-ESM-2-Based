@@ -1,0 +1,9 @@
+{
+  "run_manifest_sha256": "020429dcb9d3e2a380daff7b743ca12fcc7f83059295a7cab6832a7b5e5317ec",
+  "counts": {
+    "accepted": 800
+  },
+  "complete_five_fold_sets": 160,
+  "verified_oof_rows": 469328,
+  "incomplete_combinations": []
+}

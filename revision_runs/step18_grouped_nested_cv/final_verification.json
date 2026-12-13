@@ -1,0 +1,51 @@
+{
+  "run_manifest_sha256": "020429dcb9d3e2a380daff7b743ca12fcc7f83059295a7cab6832a7b5e5317ec",
+  "counts": {
+    "accepted": 795,
+    "failed": 5
+  },
+  "complete_five_fold_sets": 159,
+  "verified_oof_rows": 452150,
+  "incomplete_combinations": [
+    {
+      "task": "nonfouling",
+      "outer_fold": 1,
+      "classifier": "lr",
+      "representation": "esm2",
+      "status": "failed",
+      "reason": "    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+    },
+    {
+      "task": "nonfouling",
+      "outer_fold": 2,
+      "classifier": "lr",
+      "representation": "esm2",
+      "status": "failed",
+      "reason": "    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+    },
+    {
+      "task": "nonfouling",
+      "outer_fold": 3,
+      "classifier": "lr",
+      "representation": "esm2",
+      "status": "failed",
+      "reason": "    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+    },
+    {
+      "task": "nonfouling",
+      "outer_fold": 4,
+      "classifier": "lr",
+      "representation": "esm2",
+      "status": "failed",
+      "reason": "    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+    },
+    {
+      "task": "nonfouling",
+      "outer_fold": 5,
+      "classifier": "lr",
+      "representation": "esm2",
+      "status": "failed",
+      "reason": "    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+    }
+  ]
+}

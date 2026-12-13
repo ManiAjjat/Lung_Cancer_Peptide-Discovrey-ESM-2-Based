@@ -1,0 +1,11 @@
+{
+  "scope": "ONE-FOLD PILOT ONLY",
+  "counts": {
+    "accepted": 16
+  },
+  "unique_test_id_hashes": [
+    "5f15182d33eba7a7994d9d72ca89709f7c619e2b3647e5932b82872efb6e6aab"
+  ],
+  "last_session_seconds": 499.8290887000039,
+  "config_sha256": "6bca781a4c784df8afeff83d8b2be9c35f0eafc0533c2441a82db9171b037443"
+}

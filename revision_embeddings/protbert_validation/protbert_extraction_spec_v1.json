@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "model_repository": "Rostlab/prot_bert",
+  "immutable_revision": "7a894481acdc12202f0a415dd567f6cfdb698908",
+  "pinned_files": {
+    "README.md": {
+      "sha256": "ea8dafe458728e36483ffa2cc649290565542aa7314cd05caebf17c5545f6cdf",
+      "bytes": 7955,
+      "url": "https://huggingface.co/Rostlab/prot_bert/resolve/7a894481acdc12202f0a415dd567f6cfdb698908/README.md"
+    },
+    "config.json": {
+      "sha256": "44c1e1229d520841e5b29f1dd2292595219061daf0c5f5dacb4f68d1272d69a3",
+      "bytes": 361,
+      "url": "https://huggingface.co/Rostlab/prot_bert/resolve/7a894481acdc12202f0a415dd567f6cfdb698908/config.json"
+    },
+    "pytorch_model.bin": {
+      "sha256": "6ea3edd26cfefc3111176100ee2a027ed510f9c86b63e5b53a2a050b59f2af9d",
+      "bytes": 1684058277,
+      "url": "https://huggingface.co/Rostlab/prot_bert/resolve/7a894481acdc12202f0a415dd567f6cfdb698908/pytorch_model.bin"
+    },
+    "special_tokens_map.json": {
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "bytes": 112,
+      "url": "https://huggingface.co/Rostlab/prot_bert/resolve/7a894481acdc12202f0a415dd567f6cfdb698908/special_tokens_map.json"
+    },
+    "tokenizer_config.json": {
+      "sha256": "73f5e97ab29042bac49dc96f7b8a7a790994509bbd2fe3e9cd4f59affc46c2ce",
+      "bytes": 86,
+      "url": "https://huggingface.co/Rostlab/prot_bert/resolve/7a894481acdc12202f0a415dd567f6cfdb698908/tokenizer_config.json"
+    },
+    "vocab.txt": {
+      "sha256": "7ea18f4fe3a796c1146f9830d50334a251f368db96bdd0606e78846ca3a30607",
+      "bytes": 81,
+      "url": "https://huggingface.co/Rostlab/prot_bert/resolve/7a894481acdc12202f0a415dd567f6cfdb698908/vocab.txt"
+    }
+  },
+  "model_card": "https://huggingface.co/Rostlab/prot_bert/tree/7a894481acdc12202f0a415dd567f6cfdb698908",
+  "tokenizer_docs": "https://huggingface.co/docs/transformers/model_doc/bert",
+  "license": {
+    "checkpoint": "No explicit license in the pinned Hugging Face card or file tree",
+    "original_project": "ProtTrans repository is MIT licensed; checkpoint-specific terms unverified",
+    "project_license_url": "https://github.com/agemagician/ProtTrans/blob/master/LICENSE"
+  },
+  "register_sha256": "0e9a60c71018d263f393805a6976ade22f9ca51aae75f6b2534195d2edd7a3fa",
+  "selected_on": "2026-12-09",
+  "runtime": {
+    "transformers": "5.15.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "1.33.0",
+    "numpy": "2.4.6",
+    "safetensors": "0.8.0",
+    "psutil": "7.2.2",
+    "python": "3.11.16",
+    "torch": "2.14.0+cpu",
+    "platform": "Windows-10-10.0.22631-SP0"
+  },
+  "device": "cpu",
+  "inference_precision": "float32",
+  "cpu_threads": 8,
+  "deterministic_algorithms": true,
+  "eval_mode": true,
+  "gradients": false,
+  "attention_implementation": "eager",
+  "padding_side": "right",
+  "alphabet": "ACDEFGHIKLMNPQRSTVWY",
+  "sequence_transform": "Insert an ASCII space between residues. Preserve exact case and symbols.",
+  "unsupported_rule": "Reject empty, noncanonical, lowercase, whitespace-containing or over-limit inputs. No remapping or truncation.",
+  "card_ambiguity_rule": "The card shows U/Z/O/B to X. This stricter canonical benchmark policy rejects all noncanonical symbols including X.",
+  "architectural_max_total_tokens": 40000,
+  "architectural_max_residues": 39998,
+  "validation_max_total_tokens": 2048,
+  "validation_max_residues": 2046,
+  "max_length_rationale": "2048-token cap for this contract follows the longest training phase and avoids asserting validation at the architectural ceiling.",
+  "special_tokens_per_sequence": 2,
+  "final_layer_index_1_based": 30,
+  "embedding_dimension": 1024,
+  "pooling": "Arithmetic mean of final hidden states at attended, non-special residue positions only",
+  "tolerance": {
+    "atol": 0.0001,
+    "rtol": 1e-05,
+    "comparison": "abs(a-b) <= atol + rtol * abs(reference)"
+  },
+  "batch_size": 4,
+  "maximum_unique_validation_sequences": 32,
+  "cache_contract": {
+    "repository": "Rostlab/prot_bert",
+    "revision": "7a894481acdc12202f0a415dd567f6cfdb698908",
+    "weight_sha256": "6ea3edd26cfefc3111176100ee2a027ed510f9c86b63e5b53a2a050b59f2af9d",
+    "config_sha256": "44c1e1229d520841e5b29f1dd2292595219061daf0c5f5dacb4f68d1272d69a3",
+    "tokenizer_sha256": {
+      "vocab.txt": "7ea18f4fe3a796c1146f9830d50334a251f368db96bdd0606e78846ca3a30607",
+      "tokenizer_config.json": "73f5e97ab29042bac49dc96f7b8a7a790994509bbd2fe3e9cd4f59affc46c2ce",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+    },
+    "tokenizer_class": "BertTokenizer",
+    "tokenizer_version": "0.22.2",
+    "layer": "last_hidden_state",
+    "pooling": "mean_residue_tokens_only",
+    "precision": "float32",
+    "sequence_policy": "strict_canonical20_residue_spacing_v1",
+    "backend": "cpu",
+    "attention": "eager",
+    "runtime_versions": {
+      "transformers": "5.15.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.33.0",
+      "numpy": "2.4.6",
+      "safetensors": "0.8.0",
+      "psutil": "7.2.2",
+      "python": "3.11.16",
+      "torch": "2.14.0+cpu",
+      "platform": "Windows-10-10.0.22631-SP0"
+    }
+  },
+  "panel_selection": "Add shortest sequence shared by two or more tasks, then shortest and longest eligible sequence per task; break length ties lexicographically. Deduplicate by exact string, order by length then sequence; retain all task-ID links. No labels were read for selection.",
+  "locked_task_input_index_sha256": "adc04c05f5d67756eef131071ac03cde95b40281cc6caca84048ad7e4498691f",
+  "panel_sha256": "683de80a36bd8a0939f797fd462b7b7449a6b897561518e0dfa29731f9449ed3",
+  "panel_mapping_sha256": "d1685141f855151eb36193c33ae140221c4330ecfc3c599a7bf2faed2fd1b7d6",
+  "compatibility": {
+    "total_records": 29333,
+    "distinct_compatible_sequences": 27220,
+    "incompatible_records": 0,
+    "tasks": 10
+  }
+}

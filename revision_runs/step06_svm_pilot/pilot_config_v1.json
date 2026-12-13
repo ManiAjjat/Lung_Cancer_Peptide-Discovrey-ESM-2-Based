@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "locked_at": "2026-12-08T09:07:55.803734+08:00",
+  "prespecification": "Newly prespecified for the revision. No historical preregistration.",
+  "inputs": {
+    "sequences": {
+      "path": "data/ACPs_Lung_cancer.csv",
+      "sha256": "52a04ce8fe96bba03c52f5e092369b2f9ca8a237f214a197cdfb4fae564c1a00"
+    },
+    "labels": {
+      "path": "derived/lung_binary_labeled.csv",
+      "sha256": "1c2cd93bbffbd4687cab348bef3166596d0296bfc66ad25a3a207daedf245178"
+    },
+    "traditional_with_ids": {
+      "path": "derived/traditional_features.csv",
+      "sha256": "d54f96f576eca61f1f44109e2f740b2e6ce28117cef488e3851ae49b9dedd794"
+    },
+    "esm2_matrix": {
+      "path": "derived/esm2_embeddings.npy",
+      "sha256": "2a81911b13d689ba7f4069f44c27689550d737676bb0a0fd486aa9180d9cb78e"
+    },
+    "esm2_csv": {
+      "path": "derived/esm2_embeddings.csv",
+      "sha256": "7ca46a47158d71acfeb3756f68889add58d2daabf23379c520bc92fc733e95f8"
+    },
+    "esm2_ids": {
+      "path": "derived/esm2_embedding_metadata.csv",
+      "sha256": "71f8c092656872d3459d87b53596692af9391d445a7e43a2e08c6c279a83c960"
+    },
+    "esm2_generation_summary": {
+      "path": "results/step44_esm2_embedding_generation_summary.csv",
+      "sha256": "abaa1bfb36b623056899b67c02996216e8d3809f918a289161fd3546a6b471d9"
+    },
+    "esm2_generation_code": {
+      "path": "scripts/26_generate_all_esm2_embeddings.py",
+      "sha256": "8842565432d4de15b200eafdd928203c34c37d0b8891f9b6db8d640b664386e9"
+    },
+    "original_split": {
+      "path": "derived/fixed_split.csv",
+      "sha256": "d265470543866dd0a192f2ca272bf7a1f1995f2a08d71e2a08718bc523aba6a9"
+    },
+    "folds": {
+      "path": "revision_protocol/provisional_grouped_assignments.csv",
+      "sha256": "d4316e7d3a8ceec1fa5842aa7c7ccce51a6517f2a52a52504a54d028616df820"
+    },
+    "family_keys": {
+      "path": "results/step66_sequence_family_assignments.csv",
+      "sha256": "317a17d5f1e42b3f3b499c6858c85fbaab142a6070b8ce36411f173048ce5732"
+    },
+    "protocol": {
+      "path": "revision_protocol/evaluation_protocol_v4.md",
+      "sha256": "0c0d98281d1866af4bb9267bd5dfd90b2d9e0896ec6bc7bbadd35f061f351771"
+    },
+    "tested_workflow": {
+      "path": "revision_protocol/svm_workflow.py",
+      "sha256": "2eb2c66924bf47f52a52fbfe231c2efe9b02042a65d8dadaa7eb98ee53a56ff7"
+    },
+    "routing_module": {
+      "path": "revision_protocol/prediction_routing.py",
+      "sha256": "48795528644706a9bdffe448d0fc71a50ce05789d3a30b15a429c420c15c9ca5"
+    },
+    "audited_workflow": {
+      "path": "revision_runs/step06_svm_pilot/audited_svm_workflow.py",
+      "sha256": "4a9b2690d0c807cc4d0f5246361ac29d28e2a4a8de39c03b5d6a0200f9fab972"
+    },
+    "runner": {
+      "path": "revision_runs/step06_svm_pilot/run_pilot.py",
+      "sha256": "6e4873759893c76dd71d381e352e23b129b6d5fcceb38e4a286bfcc22a3e44ba"
+    }
+  },
+  "runtime": {
+    "executable": "C:\\Users\\Administrator\\.conda\\envs\\acp_esm2\\python.exe",
+    "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:12:53) [MSC v.1942 64 bit (AMD64)]",
+    "numerical_thread_limit_during_fit": 1,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.5",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "joblib": "1.5.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "ordered_candidates": [
+    {
+      "name": "C0.1_gamma-scale_pca-none",
+      "C": 0.1,
+      "gamma": "scale",
+      "pca_variance": null
+    },
+    {
+      "name": "C0.1_gamma-scale_pca-0.9",
+      "C": 0.1,
+      "gamma": "scale",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C0.1_gamma-scale_pca-0.95",
+      "C": 0.1,
+      "gamma": "scale",
+      "pca_variance": 0.95
+    },
+    {
+      "name": "C0.1_gamma-auto_pca-none",
+      "C": 0.1,
+      "gamma": "auto",
+      "pca_variance": null
+    },
+    {
+      "name": "C0.1_gamma-auto_pca-0.9",
+      "C": 0.1,
+      "gamma": "auto",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C0.1_gamma-auto_pca-0.95",
+      "C": 0.1,
+      "gamma": "auto",
+      "pca_variance": 0.95
+    },
+    {
+      "name": "C1_gamma-scale_pca-none",
+      "C": 1,
+      "gamma": "scale",
+      "pca_variance": null
+    },
+    {
+      "name": "C1_gamma-scale_pca-0.9",
+      "C": 1,
+      "gamma": "scale",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C1_gamma-scale_pca-0.95",
+      "C": 1,
+      "gamma": "scale",
+      "pca_variance": 0.95
+    },
+    {
+      "name": "C1_gamma-auto_pca-none",
+      "C": 1,
+      "gamma": "auto",
+      "pca_variance": null
+    },
+    {
+      "name": "C1_gamma-auto_pca-0.9",
+      "C": 1,
+      "gamma": "auto",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C1_gamma-auto_pca-0.95",
+      "C": 1,
+      "gamma": "auto",
+      "pca_variance": 0.95
+    },
+    {
+      "name": "C10_gamma-scale_pca-none",
+      "C": 10,
+      "gamma": "scale",
+      "pca_variance": null
+    },
+    {
+      "name": "C10_gamma-scale_pca-0.9",
+      "C": 10,
+      "gamma": "scale",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C10_gamma-scale_pca-0.95",
+      "C": 10,
+      "gamma": "scale",
+      "pca_variance": 0.95
+    },
+    {
+      "name": "C10_gamma-auto_pca-none",
+      "C": 10,
+      "gamma": "auto",
+      "pca_variance": null
+    },
+    {
+      "name": "C10_gamma-auto_pca-0.9",
+      "C": 10,
+      "gamma": "auto",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C10_gamma-auto_pca-0.95",
+      "C": 10,
+      "gamma": "auto",
+      "pca_variance": 0.95
+    },
+    {
+      "name": "C100_gamma-scale_pca-none",
+      "C": 100,
+      "gamma": "scale",
+      "pca_variance": null
+    },
+    {
+      "name": "C100_gamma-scale_pca-0.9",
+      "C": 100,
+      "gamma": "scale",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C100_gamma-scale_pca-0.95",
+      "C": 100,
+      "gamma": "scale",
+      "pca_variance": 0.95
+    },
+    {
+      "name": "C100_gamma-auto_pca-none",
+      "C": 100,
+      "gamma": "auto",
+      "pca_variance": null
+    },
+    {
+      "name": "C100_gamma-auto_pca-0.9",
+      "C": 100,
+      "gamma": "auto",
+      "pca_variance": 0.9
+    },
+    {
+      "name": "C100_gamma-auto_pca-0.95",
+      "C": 100,
+      "gamma": "auto",
+      "pca_variance": 0.95
+    }
+  ],
+  "scope": {
+    "analysis": "benchmark",
+    "outer_fold": 1,
+    "inner_folds": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "group_threshold": 0.8,
+    "representations": [
+      "traditional",
+      "esm2"
+    ],
+    "classifier": "RBF-SVM",
+    "peptides": 901
+  },
+  "preprocessing": "StandardScaler plus optional full-solver variance-target PCA, fit within partition.",
+  "svm": {
+    "kernel": "rbf",
+    "class_weight": "balanced",
+    "internal_probability": false,
+    "sklearn_1_9_probability_keyword": "omitted",
+    "other_settings": "installed defaults"
+  },
+  "calibration": {
+    "OOF": "reuse selected configuration's four family-excluding inner margins",
+    "estimator": "LogisticRegression",
+    "solver": "lbfgs",
+    "C": 1.0,
+    "l1_ratio": 0.0,
+    "fit_intercept": true,
+    "class_weight": null,
+    "sample_weight": null,
+    "max_iter": 1000,
+    "tol": 1e-08,
+    "requires_finite_nonconstant_margins_positive_slope_and_convergence": true
+  },
+  "selection": "Mean inner-fold average precision from raw margins. First candidate wins exact ties.",
+  "metrics": {
+    "fold_ranking": "raw decision margins",
+    "pooled_ranking": "probabilities",
+    "classification_threshold": 0.5,
+    "positive_rule": ">=",
+    "brier": "probabilities",
+    "undefined_policy": "unavailable with reason per prediction_routing",
+    "verification": "exact metric and count equality after round-trip CSV reload"
+  },
+  "acceptance_checks": [
+    "input_validation",
+    "fit_isolation",
+    "same_expected_ids",
+    "finite_predictions",
+    "calibration",
+    "saved_metric_reproduction",
+    "locked_hashes"
+  ]
+}

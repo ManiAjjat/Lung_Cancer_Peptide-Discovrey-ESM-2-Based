@@ -1,0 +1,16 @@
+{
+  "amendment_sha256": "70c0b8de42e3e7f8bf7e17c46761bb91702ffb13211b06f5e13b73ef1e818aa4",
+  "initialization": "all zero",
+  "initial_parameter_count": 1281,
+  "success": true,
+  "status": 0,
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "iterations": 24145,
+  "function_evaluations": 26271,
+  "gradient_evaluations": 26271,
+  "objective": 0.1763049735117556,
+  "gradient_inf_norm": 9.568182459178302e-07,
+  "gradient_l2_norm": 1.0014091692745657e-05,
+  "finite_solver_output": true,
+  "optimizer_seconds": 175.95382240001345
+}

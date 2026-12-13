@@ -26,7 +26,6 @@ ist-project/
 |-- data/                  # Source peptide dataset
 |-- derived/               # Processed labels, splits, features, and embeddings
 |-- figures/               # Analysis figures produced throughout the workflow
-|-- manuscript/            # Manuscript tables, figures, methods, and supplements
 |-- results/               # Statistical summaries, metrics, predictions, and QC
 |-- scripts/               # Numbered reproducible analysis scripts
 |-- src/ist_project/       # Python package scaffold
@@ -35,7 +34,16 @@ ist-project/
 `-- software_versions.txt  # Versions used for the completed analysis
 ```
 
-The curated supplementary package is indexed at [`manuscript/supplementary_files/README.md`](manuscript/supplementary_files/README.md). Main-text tables are in [`manuscript/tables`](manuscript/tables), and high-impact figure layouts are in [`manuscript/main_figures_high_impact`](manuscript/main_figures_high_impact).
+
+## Revised grouped benchmark
+
+The revision evaluates ten peptide tasks using grouped nested cross-validation, four classifiers and four representations. [Aggregate-v2 QC](revision_runs/step21_lr_production_repair/final_repair_qc.md) records 800 accepted outer evaluations and 160 complete five-fold prediction sets.
+
+- [Evaluation protocol](revision_protocol/evaluation_protocol_v4.md) and [locked tasks](revision_data/benchmark_batch02/locked_task_register.csv)
+- [All-task AP results](revision_runs/step21_lr_production_repair/aggregate_v2/ap_descriptive_by_task.csv), [fold metrics](revision_runs/step21_lr_production_repair/aggregate_v2/fold_metrics.csv) and [pooled metrics](revision_runs/step21_lr_production_repair/aggregate_v2/pooled_oof_metrics.csv)
+- [Paired uncertainty review](revision_results/step22_paired_uncertainty/results_review.md) and [comparison specification](revision_results/step22_paired_uncertainty/uncertainty_spec_v1.json)
+
+The revision folders contain analysis source code, frozen specifications, derived results and supporting documentation. Some paths in the original manifests refer to local artifacts outside this upload, including source data snapshots, model weights, feature matrices, fitted models, and per-peptide predictions. Executing the full pipeline requires those inputs and matching hashes. The results review describes uncertainty conditional on the fitted models and fixed out-of-fold predictions.
 
 ## Dataset
 

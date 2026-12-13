@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "release": {
+    "path": "revision_runs/step21_lr_production_repair/aggregate_v2/results_release_manifest.json",
+    "sha256": "87db120474357e66a9869c0ecb5d27fe5c7a741a32b188263ea496c81c6be444"
+  },
+  "script": {
+    "path": "revision_results/step22_paired_uncertainty/analyze.py",
+    "sha256": "8e00fa0a9614a869883abdc45999a7209df774926459a484f5cb04f9e8088b80"
+  },
+  "rng": "NumPy PCG64",
+  "numpy": "2.4.6",
+  "seeds": {
+    "sanders_cpp": 5916393893863679551,
+    "antiangiopred": 16602021139335891004,
+    "ahtpin": 9306621661553833789,
+    "lung": 15500179827369329312,
+    "grisoni_breast": 9516033527263804680,
+    "idppiv": 11634762430207731865,
+    "anticp2": 14437945946652676568,
+    "hemopi2": 12640314330979119730,
+    "aippred": 9316107402002908222,
+    "nonfouling": 228270192362311356
+  },
+  "attempts": 5000,
+  "batch_size": 32,
+  "comparisons": [
+    {
+      "left": "esm2",
+      "right": "traditional",
+      "family": "primary"
+    },
+    {
+      "left": "protbert",
+      "right": "traditional",
+      "family": "primary"
+    },
+    {
+      "left": "progen2",
+      "right": "traditional",
+      "family": "primary"
+    },
+    {
+      "left": "protbert",
+      "right": "esm2",
+      "family": "secondary"
+    },
+    {
+      "left": "progen2",
+      "right": "esm2",
+      "family": "secondary"
+    },
+    {
+      "left": "progen2",
+      "right": "protbert",
+      "family": "secondary"
+    }
+  ],
+  "primary": "Unweighted mean of the five paired outer-fold average precision differences.",
+  "routing": "SVM raw decision margins for within-fold AP and AUROC. All other ranking uses class-1 probabilities. MCC and F1 use the inclusive 0.50 threshold. Brier is mean squared probability error, with lower better.",
+  "metrics": [
+    "average_precision",
+    "auroc",
+    "mcc",
+    "f1",
+    "brier_score"
+  ],
+  "scopes": [
+    "mean_outer_fold",
+    "pooled_oof"
+  ],
+  "resampling": "For each replicate and fold draw the original number of families uniformly with replacement, represented as multinomial family multiplicities in sorted family order. Apply the same multiplicities across models, retaining full family membership. Pooled uses the concatenated fold weights.",
+  "invalidity": "Undefined on either side in any required fold makes the entire paired mean-fold replicate undefined. Pooled undefinedness evaluated on pooled weights. Store reasons per side and required fold; no replacements.",
+  "reasons": {
+    "0": "defined",
+    "1": "requires both true classes",
+    "2": "requires both true and both predicted classes",
+    "3": "no true or predicted positives"
+  },
+  "interval": {
+    "label": "Descriptive family-cluster bootstrap intervals conditional on fitted models and fixed OOF predictions.",
+    "percentiles": [
+      0.025,
+      0.975
+    ],
+    "method": "linear",
+    "minimum_valid": 4750
+  },
+  "replicate_archive": "NPZ axes and reason codes in bootstrap_layout.json. Rows 1 to 5000 are all attempted IDs. Per-fold multiplicities are stored alongside the differences.",
+  "dependencies": "Each task evaluated separately. No fitting, cross-task peptide pooling, multiplicity-adjusted inference, or repeated partitions."
+}

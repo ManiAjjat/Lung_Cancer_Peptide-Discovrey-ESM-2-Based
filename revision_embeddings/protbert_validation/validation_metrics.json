@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "model_state": {
+    "missing_keys": [],
+    "unexpected_keys": [
+      "bert.pooler.dense.bias",
+      "bert.pooler.dense.weight",
+      "cls.predictions.bias",
+      "cls.predictions.decoder.bias",
+      "cls.predictions.decoder.weight",
+      "cls.predictions.transform.LayerNorm.bias",
+      "cls.predictions.transform.LayerNorm.weight",
+      "cls.predictions.transform.dense.bias",
+      "cls.predictions.transform.dense.weight",
+      "cls.seq_relationship.bias",
+      "cls.seq_relationship.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "shape": [
+    19,
+    1024
+  ],
+  "peptide_task_links": 26,
+  "device": "cpu",
+  "dtype": "float32",
+  "time_through_inference_seconds": 14.69455919999973,
+  "verify_and_load_seconds": 3.305723599999965,
+  "peak_working_set_bytes": 2223222784,
+  "final_working_set_bytes": 2164887552,
+  "batch_seconds_by_check": {
+    "warmup": 1.5098727999998118,
+    "single": 2.2090330999999424,
+    "padded": 2.5901193999998213,
+    "reordered": 2.5552448000003096,
+    "repeated": 2.5177425000006224
+  },
+  "worst_abs_difference_by_check": {
+    "padded_vs_single": 4.887580871582031e-05,
+    "reordered_vs_padded": 0.0,
+    "repeated_vs_padded": 0.0
+  },
+  "embedding_sha256": "53b039c6d3f7a9e1757f4df49b50212dad9b67c1d6ce153ed618b3a8e6dcb67a"
+}

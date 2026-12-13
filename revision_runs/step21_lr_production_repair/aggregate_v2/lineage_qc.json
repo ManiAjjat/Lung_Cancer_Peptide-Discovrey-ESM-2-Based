@@ -1,0 +1,26 @@
+{
+  "run_manifest_sha256": "020429dcb9d3e2a380daff7b743ca12fcc7f83059295a7cab6832a7b5e5317ec",
+  "script_sha256": "5a07c7de370e1cb197f25b1842667f2833be717ca9750351caf6ea8470a815d9",
+  "checked": {
+    "sanders_cpp": 80,
+    "antiangiopred": 80,
+    "ahtpin": 80,
+    "lung": 80,
+    "grisoni_breast": 80,
+    "idppiv": 80,
+    "anticp2": 80,
+    "hemopi2": 80,
+    "aippred": 80,
+    "nonfouling": 80
+  },
+  "accepted_combinations": 800,
+  "fit_events": {
+    "scaler.fit": 38800,
+    "estimator.fit": 58200,
+    "pca.fit": 25759,
+    "scaler.transform.fit": 19400,
+    "svm.fit": 19400,
+    "pca.transform.fit": 12895,
+    "sigmoid.fit": 200
+  }
+}

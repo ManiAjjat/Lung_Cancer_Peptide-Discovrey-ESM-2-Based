@@ -1,0 +1,38 @@
+{
+  "amendment_sha256": "70c0b8de42e3e7f8bf7e17c46761bb91702ffb13211b06f5e13b73ef1e818aa4",
+  "outer": 1,
+  "inner": 2,
+  "candidate": {
+    "name": "lr_22",
+    "C": 10000,
+    "pca_variance": null
+  },
+  "valid": true,
+  "fit_seconds": 176.12993939995067,
+  "training_rows": 10308,
+  "finite_coefficients": true,
+  "warnings": [],
+  "initialization": "all zero",
+  "initial_parameter_count": 1281,
+  "success": true,
+  "status": 0,
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "iterations": 24145,
+  "function_evaluations": 26271,
+  "gradient_evaluations": 26271,
+  "objective": 0.1763049735117556,
+  "gradient_inf_norm": 9.568182459178302e-07,
+  "gradient_l2_norm": 1.0014091692745657e-05,
+  "finite_solver_output": true,
+  "optimizer_seconds": 175.95382240001345,
+  "artifacts": [
+    {
+      "path": "revision_runs/step20_lr_diagnostic/optimization_diagnostics.json",
+      "sha256": "d9faef03b2d14f3e10d249fc585b716feb73272d07da866aafb02902fe89a970"
+    },
+    {
+      "path": "revision_runs/step20_lr_diagnostic/diagnostic_model.joblib",
+      "sha256": "23434fe9db255387a13f04f415fa812a6712ebc63e6201a2915ef40bb3e5dcf0"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+outer_fold,status,detail,receipt
+1,failed,RuntimeError: Amended L-BFGS-B convergence failed: STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,combinations/1/lr/esm2/production_receipt.json
+2,accepted,,combinations/2/lr/esm2/production_receipt.json
+3,failed,RuntimeError: Amended L-BFGS-B convergence failed: STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,combinations/3/lr/esm2/production_receipt.json
+4,failed,RuntimeError: Amended L-BFGS-B convergence failed: STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,combinations/4/lr/esm2/production_receipt.json
+5,failed,RuntimeError: Amended L-BFGS-B convergence failed: STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,combinations/5/lr/esm2/production_receipt.json
