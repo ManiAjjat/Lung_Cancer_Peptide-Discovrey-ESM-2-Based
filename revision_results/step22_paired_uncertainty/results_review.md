@@ -37,10 +37,4 @@ Suppressed interval counts by scope and metric are mean_outer_fold auroc (24), m
 
 The ten tasks span nine named published collections. Lung and breast share the Grisoni collection, CancerPPD and PDB proxy sourcing. AntiCP 2.0 also draws on CancerPPD and prior peptide datasets. HemoPI2 and Nonfouling have hemolysis-source links. AntiAngioPred and AHTpin use Swiss-Prot sources, and iDPPIV and AHTpin share BIOPEP sourcing. These dependencies and exact overlaps limit cross-task interpretation. Peptides were not pooled across tasks. Folds and tasks were not treated as independent replications.
 
-## Remaining revision work
 
-- Ordinary stratified nested-CV comparison.
-- Measured-only sensitivity analysis.
-- ESM-2 batch-variation impact.
-- Main and supplementary figure replacement decisions.
-- Scientific Contribution section and point-by-point editor response.
